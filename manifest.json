@@ -1,6 +1,6 @@
 {
   "product": "AirMonitor",
-  "version": "0.1.25-alpha-development",
-  "firmware": "https://github.com/degaus72/AirMonitor-Firmware/releases/download/v0.1.25-alpha-development/AirMonitor-0.1.25-alpha-development.bin",
-  "sha256": "dfb930078dbef9cbd6a9e4de567225dc4a429b24b1c079c304ae2caca15a3ae3"
+  "version": "0.1.26-alpha-development",
+  "firmware": "https://github.com/degaus72/AirMonitor-Firmware/releases/download/v0.1.26-alpha-development/AirMonitor-0.1.26-alpha-development.bin",
+  "sha256": "016092e1fe4d33983da1dd20d37ba85b5692eb79496f762e56e72511324a49d6"
 }
